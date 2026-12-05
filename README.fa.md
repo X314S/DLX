@@ -1,4 +1,3 @@
-<h1 align="center">DLX</h1>
 <p align="center"><img src="docs/dlx-cover.jpg" alt="DLX on a Windows laptop and an Android phone" width="1100"></p>
 <p align="center" dir="rtl"><strong>دانلود ویدیو، صدا و زیرنویس با DLX روی ویندوز و اندروید</strong></p>
 <p align="center">
