@@ -1,4 +1,3 @@
-<h1 align="center">DLX</h1>
 <p align="center"><img src="docs/dlx-cover.jpg" alt="DLX on a Windows laptop and an Android phone" width="1100"></p>
 <p align="center"><strong>Download video, audio, and subtitles on Windows and Android</strong></p>
 <p align="center">
